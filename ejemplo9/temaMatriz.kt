@@ -11,7 +11,6 @@ o matriz 1 para almacenar la primera matriz.
 o matriz2 para almacenar la segunda matriz.
 o resultado para guardar la suma
 */
-
 import java.util.Scanner
 
 fun main() {

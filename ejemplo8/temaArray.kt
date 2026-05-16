@@ -28,3 +28,4 @@ fun main(){
     )
     println(matriz[1][0])
 }
+
